@@ -1,0 +1,41 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]: 📂
+      - heading "Documentación" [level=3] [ref=e6]
+    - link "Plan de Pruebas" [ref=e7] [cursor=pointer]:
+      - /url: https://docs.google.com/document/d/1mw2tHUOUtaQeuTKEvuixQkx5sPYfQTgVr5d5Hxb17q8/edit?tab=t.0
+    - link "Doc. Funcional" [ref=e8] [cursor=pointer]:
+      - /url: https://docs.google.com/document/d/1KcJmUn0KpLSNQxVGpXlYsOVFYvabJrrsrYG_KFsHDq4/edit?tab=t.0
+  - generic [ref=e10]:
+    - img [ref=e12]
+    - heading "HOME BANKING" [level=1] [ref=e15]
+    - paragraph [ref=e16]: Personal Banking Excellence
+    - generic [ref=e17]:
+      - generic [ref=e18]:
+        - generic [ref=e19]: Usuario
+        - textbox "Usuario" [ref=e20]
+      - generic [ref=e21]:
+        - generic [ref=e22]: Contraseña
+        - textbox "Contraseña" [ref=e23]
+      - generic [ref=e25] [cursor=pointer]:
+        - checkbox "Recordarme" [ref=e26]
+        - generic [ref=e27]: Recordarme
+      - button "Ingresar" [ref=e28] [cursor=pointer]:
+        - generic [ref=e29]: Ingresar
+    - generic [ref=e30]:
+      - paragraph [ref=e31]: "Credenciales de prueba:"
+      - generic [ref=e32]:
+        - generic [ref=e33]:
+          - strong [ref=e34]: "Usuario válido:"
+          - text: demo / demo123
+        - generic [ref=e35]:
+          - strong [ref=e36]: "Error credenciales:"
+          - text: wrong / wrong
+        - generic [ref=e37]:
+          - strong [ref=e38]: "Cuenta bloqueada:"
+          - text: locked / locked
+```
